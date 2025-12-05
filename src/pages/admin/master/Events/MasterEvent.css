@@ -1,0 +1,47 @@
+.wrapper-percentage-event {
+    background-image: url('../../../../assets/icons/StarPercentage.png');
+    background-repeat: no-repeat;
+    background-size: 35px 35px;
+    padding-top: 7px;
+    padding-left: 6px;
+    background-position: center;
+}
+
+#masterEventList .ant-table-cell {
+    background-color: white;
+}
+
+#masterEventList .ant-table-expand-icon-col {
+    width: 10px !important;
+}
+
+#masterEventList .placeholder-select {
+    color: #A8A8A8 !important;
+}
+button.ant-switch.switch-background{
+    background-color: #ECF1F4 !important;
+}
+
+button.ant-switch-checked.switch-background{
+    background-color: #1677ff !important;
+}
+.task-number-list {
+    vertical-align: baseline;
+    padding-top: 7px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.col-task-list .ant-form-item {
+    margin-bottom: 0;
+}
+
+.ant-picker-ok .ant-btn  {
+    background-color: #DD0000 !important;
+    color: white;
+
+}
+
+#formDataEvent .ant-tag-close-icon {
+    margin-left: 10px;
+    margin-bottom: 6px;
+}

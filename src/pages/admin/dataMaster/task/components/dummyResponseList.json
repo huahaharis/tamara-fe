@@ -1,0 +1,106 @@
+{
+    "data": {
+        "content": [
+            {
+                "created_date": "2023-08-30T23:25:02.625+0700",
+                "updated_date": "2023-08-30T23:25:02.625+0700",
+                "id": "80f17de2-84b5-4fbf-824a-a87e19fbc2de",
+                "title": "java fundamental",
+                "description": "quiz java fundamental week 1",
+                "createdBy": {
+                    "id": 1,
+                    "username": "admin@mail.com",
+                    "fullname": "ALDI",
+                    "enabled": true,
+                    "roles": [
+                        {
+                            "id": 1,
+                            "name": "ROLE_ADMIN",
+                            "type": "user_role"
+                        }
+                    ],
+                    "blocked": false
+                },
+                "modifiedBy": {
+                    "id": 1,
+                    "username": "admin@mail.com",
+                    "fullname": "ALDI",
+                    "enabled": true,
+                    "roles": [
+                        {
+                            "id": 1,
+                            "name": "ROLE_ADMIN",
+                            "type": "user_role"
+                        }
+                    ],
+                    "blocked": false
+                },
+                "question": [
+                    {
+                        "created_date": "2023-08-30T23:26:52.650+0700",
+                        "updated_date": "2023-08-30T23:26:52.650+0700",
+                        "id": "d2fee65a-9496-4318-acea-3972a0a8eb51",
+                        "question": "what is a function?",
+                        "answer": [
+                            {
+                                "created_date": "2023-08-30T23:35:10.945+0700",
+                                "updated_date": "2023-08-30T23:35:10.945+0700",
+                                "id": "f9852087-a644-4592-a8d3-3a4b38622193",
+                                "answer": "an object is ....",
+                                "isAnswer": true
+                            },
+                            {
+                                "created_date": "2023-08-30T23:35:10.945+0700",
+                                "updated_date": "2023-08-30T23:35:10.945+0700",
+                                "id": "f9852087-a644-4592-a8d3-3a4b38622193",
+                                "answer": "an object is ....",
+                                "isAnswer": false
+                            },
+                            {
+                                "created_date": "2023-08-30T23:35:10.945+0700",
+                                "updated_date": "2023-08-30T23:35:10.945+0700",
+                                "id": "f9852087-a644-4592-a8d3-3a4b38622193",
+                                "answer": "an object is ....",
+                                "isAnswer": true
+                            },
+                            {
+                                "created_date": "2023-08-30T23:35:10.945+0700",
+                                "updated_date": "2023-08-30T23:35:10.945+0700",
+                                "id": "f9852087-a644-4592-a8d3-3a4b38622193",
+                                "answer": "an object is ....",
+                                "isAnswer": true
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "pageable": {
+            "sort": {
+                "empty": false,
+                "sorted": true,
+                "unsorted": false
+            },
+            "offset": 0,
+            "pageNumber": 0,
+            "pageSize": 10,
+            "paged": true,
+            "unpaged": false
+        },
+        "last": true,
+        "totalElements": 4,
+        "totalPages": 1,
+        "size": 10,
+        "number": 0,
+        "sort": {
+            "empty": false,
+            "sorted": true,
+            "unsorted": false
+        },
+        "first": true,
+        "numberOfElements": 4,
+        "empty": false
+    },
+    "message": "Success",
+    "status": 200
+}
